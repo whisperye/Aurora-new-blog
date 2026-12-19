@@ -1,6 +1,6 @@
 #App-Container:has(#article-list) > .app-banner-image {
   pointer-events: none;
-  /* 把这里换成你自己的首页横幅图，图片放在 source/img/ 下 */
+  /* 把横幅图片保存为 source/img/your-banner.jpg 即可启用。 */
   background: url('../img/your-banner.jpg') center 72% / cover no-repeat !important;
   opacity: 1 !important;
   transition: none;

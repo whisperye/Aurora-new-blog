@@ -2,7 +2,7 @@
   <section class="home-learning-routes" aria-labelledby="home-learning-routes-title">
     <header class="home-learning-routes__header">
       <h2 id="home-learning-routes-title">学习路线</h2>
-      <p>第一次来？挑一条路线，从第一篇读起。</p>
+      <p>两条学习路线，可以按自己的进度阅读。</p>
     </header>
     <div class="home-learning-routes__grid">
       <article class="learning-route learning-route--java">
@@ -19,7 +19,9 @@
           <li><span>继承与多态</span></li>
           <li><span>抽象类与接口</span></li>
         </ol>
-        <div class="learning-route__links"><a href="<%= root %>post/java0/">从第 1 篇开始 →</a></div>
+        <% if (postUrl('java0')) { %>
+          <div class="learning-route__links"><a href="<%= postUrl('java0') %>">从第 1 篇开始 →</a></div>
+        <% } %>
       </article>
       <article class="learning-route learning-route--algorithm">
         <header class="learning-route__header">
@@ -34,10 +36,12 @@
           <li><span>深度优先搜索</span></li>
           <li><span>广度优先搜索</span></li>
         </ol>
-        <div class="learning-route__links">
-          <a href="<%= root %>post/TU/">从图与搜索开始 →</a>
-          <a href="<%= root %>post/quick-sort/">试试快速排序动画 ↗</a>
-        </div>
+        <% if (postUrl('TU') || postUrl('quick-sort')) { %>
+          <div class="learning-route__links">
+            <% if (postUrl('TU')) { %><a href="<%= postUrl('TU') %>">从图与搜索开始 →</a><% } %>
+            <% if (postUrl('quick-sort')) { %><a href="<%= postUrl('quick-sort') %>">试试快速排序动画 ↗</a><% } %>
+          </div>
+        <% } %>
       </article>
     </div>
   </section>

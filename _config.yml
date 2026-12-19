@@ -12,7 +12,6 @@ description: 一个基于 Hexo + Aurora 的博客  # [改] 站点描述
 author: 你的名字          # [改] 作者名
 language: zh
 timezone: Asia/Shanghai
-aurora_journal: true
 SEOTitle: 我的博客          # [改] SEO 标题
 
 # URL
@@ -38,7 +37,7 @@ skip_render:
   - 'aurora-vendor/**'
 
 # Avatar
-sidebar-avatar: img/avatar.png
+sidebar-avatar: img/avatar.svg # [改] 侧边栏头像
 avatar_style:
   radius: true
 github_username: 'username'  # [改] 你的 GitHub 用户名

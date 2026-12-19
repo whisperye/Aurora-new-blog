@@ -41,6 +41,7 @@ jobs:
           writeFileSync('_config.pages.yml', JSON.stringify({ url: url.href }));
           NODE
           npm run build -- --config _config.yml,_config.pages.yml
+      - run: npm run check:build
       - uses: actions/upload-pages-artifact@v4
         with:
           path: public

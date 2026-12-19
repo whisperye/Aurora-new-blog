@@ -1,33 +1,3 @@
-:root {
-  --blog-cursor-default: url('../img/cursors/default.png') 2 2, default;
-  --blog-cursor-pikachu: url('../img/cursors/pointer.png') 8 8, pointer;
-}
-
-@media (any-hover: hover) and (any-pointer: fine) {
-  html,
-  body {
-    cursor: var(--blog-cursor-default);
-  }
-
-  /* 让卡片、标签以及按钮内的图标和文字都使用皮卡丘光标。 */
-  :is(
-    a[href], button, summary, [role="button"], [role="tab"],
-    input:is([type="button"], [type="submit"], [type="reset"], [type="checkbox"], [type="radio"]),
-    .article-container, .clickable, .cursor-pointer, .tab li, .post-html img
-  ):not(:disabled, [aria-disabled="true"]) {
-    &,
-    & :not(iframe, :disabled, input, textarea, [contenteditable]) {
-      cursor: var(--blog-cursor-pikachu) !important;
-    }
-  }
-
-  /* 普通区域按下时切换，松开后恢复。 */
-  html:is(:active, :has(:active)),
-  html:is(:active, :has(:active)) :not(iframe) {
-    cursor: var(--blog-cursor-pikachu) !important;
-  }
-}
-
 #blog-cursor-effects {
   position: fixed;
   inset: 0;

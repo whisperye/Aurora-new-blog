@@ -8,7 +8,8 @@
     "server": "hexo server",
     "clean": "hexo clean",
     "deploy": "hexo deploy",
-    "apply-custom": "node scripts/apply-custom.js"
+    "apply-custom": "node scripts/apply-custom.js",
+    "check:build": "node --test test/build.test.cjs"
   },
   "hexo": {
     "version": "7.3.0"

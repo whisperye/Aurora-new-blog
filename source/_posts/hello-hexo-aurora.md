@@ -1,6 +1,7 @@
 ---
 title: 欢迎使用 Hexo Aurora 博客模板
 date: 2026-12-19 16:10:00
+cover: /img/avatar.svg
 tags:
   - 模板
   - Hexo
@@ -51,10 +52,10 @@ print(greet("Aurora"))
 
 | 命令 | 作用 |
 | --- | --- |
-| `npm install` | 安装依赖 |
+| `npm ci` | 安装锁定版本的依赖 |
 | `npm run apply-custom` | 应用主题定制 |
 | `npm run server` | 本地预览 |
-| `git push` | 触发自动部署 |
+| `git push` | Pages 已选择 GitHub Actions 后，推送到 `main` 触发自动部署 |
 
 ## 如何写新文章
 

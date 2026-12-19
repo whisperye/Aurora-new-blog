@@ -14,8 +14,8 @@ site:
   link: '/'
   language: zh-CN
   multi_language: true
-  logo: '/img/avatar.png'        # [改] 头像路径（放 source/img/ 下）
-  avatar: '/img/avatar.png'
+  logo: '/img/avatar.svg'        # [改] 头像路径（放 source/img/ 下）
+  avatar: '/img/avatar.svg'      # [改] 头像路径
   beian:
     number: ''
     link: ''
@@ -63,7 +63,7 @@ socials:
 #! ---------------------------------------------------------------
 site_meta:
   cdn: cn
-  favicon: '/img/avatar.png'
+  favicon: '/img/avatar.svg'     # [改] 浏览器标签页图标
   description: 我的个人博客   # [改]
   keywords: ''
   author: 你的名字           # [改]
