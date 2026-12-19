@@ -1,6 +1,7 @@
 #App-Container:has(#article-list) > .app-banner-image {
   pointer-events: none;
-  background: url('../img/IMG_20250817_185757.jpg') center 72% / cover no-repeat !important;
+  /* 把这里换成你自己的首页横幅图，图片放在 source/img/ 下 */
+  background: url('../img/your-banner.jpg') center 72% / cover no-repeat !important;
   opacity: 1 !important;
   transition: none;
 }

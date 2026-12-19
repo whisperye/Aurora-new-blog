@@ -1,13 +1,11 @@
+// 系列阅读：把文章按主题串起来，key 是系列名，value 是文章 slug 列表
 exports.series = {
-  'Java 入门': ['java0', 'java1', 'java2', 'java3', 'java4', 'java5', 'java6'],
-  '图与搜索': ['TU', 'dfs', 'bfs'],
-  '排序算法': ['quick-sort', 'merge-sort']
+  '示例系列': ['hello-hexo-aurora']
 };
 
+// 成长里程碑：时间轴页面按日期展示，格式 [日期, 事件, 关联文章 slug]
+// 把这里换成你自己的里程碑即可
 exports.milestones = [
-  ['2026.09', '进入西南石油大学', 'hello-world'],
-  ['2026.11', '加入 LEC', 'live-thanks'],
-  ['2026.11.27', '写下第一篇博客', 'hello-world'],
-  ['2026.11.28', '开始学习算法', 'quick-sort'],
-  ['2026.12.12', '开始学习 Java', 'java0']
+  ['2026.01.01', '写下第一篇博客', 'hello-hexo-aurora'],
+  ['2026.02.01', '开始学习某门语言', 'hello-hexo-aurora']
 ];
