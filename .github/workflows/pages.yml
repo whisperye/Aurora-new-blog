@@ -38,7 +38,11 @@ jobs:
           node - <<'NODE'
           const { writeFileSync } = require('node:fs');
           const url = new URL(process.env.PAGES_URL);
-          writeFileSync('_config.pages.yml', JSON.stringify({ url: url.href }));
+          // root 需要与部署子路径保持一致，否则资源路径会 404
+          writeFileSync('_config.pages.yml', JSON.stringify({
+            url: url.href,
+            root: url.pathname
+          }));
           NODE
           npm run build -- --config _config.yml,_config.pages.yml
       - uses: actions/upload-pages-artifact@v4

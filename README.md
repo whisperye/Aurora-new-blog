@@ -60,6 +60,10 @@ npm run server
 
 编辑 `_config.yml`，把标注了 `[改]` 的字段（标题、作者、GitHub 用户名、URL 等）改成你自己的。
 
+> **关于 `root` 路径**：本地预览时保持 `root: /` 即可；部署到 GitHub Pages 时，
+> 工作流会自动根据仓库名算出正确的子路径（如 `/你的仓库名/`），无需手动改。
+> 只有当你用 `username.github.io` 这种用户主页仓库时，部署地址才是根路径。
+
 ### 6. 写文章并发布
 
 文章放在 `source/_posts/`，Markdown 格式。写好推上去即可自动部署：
