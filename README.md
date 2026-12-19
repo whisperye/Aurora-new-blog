@@ -19,7 +19,7 @@
 - **Aurora 主题**（从 npm 安装，不内嵌主题源码或覆盖其首页入口）
 - **学习路线板块**：首页展示学习主线与进度
 - **打字机副标题、光标特效、可选首页横幅**
-- **示例文章和扩展示例文件**：可自行加入 Java 互动卡片；`custom/journal/` 还保留了时间轴、随笔等未启用的示例模板
+- **成长时间轴、生活随笔和系列阅读**：导航中可直接打开两个页面，文章开头的系列目录可在两篇示例之间跳转
 - **GitHub Actions 自动部署**到 Pages
 
 定制文件放在 `custom/` 目录，构建时复制主题资源，再由 Hexo 加载需要的样式和脚本。
@@ -34,7 +34,7 @@
 
 ## 📖 使用手册
 
-首次安装与发布以本页为准。[博客编辑与发布笔记](博客编辑与发布笔记.md)是个人博客的维护记录，可参考其中的写作、配图和动画思路，但部分文件和功能并不包含在这个模板里。
+首次安装与发布见下方。[博客编辑与发布笔记](博客编辑与发布笔记.md)介绍如何在这份模板里发文章、配图、更新成长时间轴、收录生活随笔和维护系列目录。
 
 ## 🚀 快速开始
 
@@ -72,6 +72,10 @@ npm run server
 
 浏览器打开 http://localhost:4000 查看效果。
 
+- [成长时间轴](http://localhost:4000/page/timeline/)
+- [生活随笔](http://localhost:4000/page/life/)
+- [系列阅读示例](http://localhost:4000/post/hello-hexo-aurora/)
+
 也可以用 `npm run build` 生成 `public/`，再用 `npm run check:build` 检查首页资源是否齐全。
 
 ### 5. 首次开启 Pages 并发布
@@ -94,11 +98,12 @@ git push origin main
 .
 ├── .github/workflows/   # 自动部署工作流
 ├── custom/              # 学习路线、样式和脚本
-│   ├── journal/         # 学习路线和 journal 示例模板
+│   ├── journal/         # 学习路线、时间轴、随笔和系列目录
 │   └── source/          # 自定义 CSS / JS
 ├── scripts/
 │   ├── apply-custom.js  # 复制定制资源
-│   └── aurora-custom-assets.js # 加载定制，不覆盖上游首页
+│   ├── aurora-custom-assets.js # 加载定制，不覆盖上游首页
+│   └── aurora-journal.js # 生成日志页面和系列目录
 ├── source/
 │   ├── _posts/          # 你的文章（Markdown）
 │   └── img/             # 图片资源

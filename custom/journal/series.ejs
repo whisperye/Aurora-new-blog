@@ -1,3 +1,8 @@
-<details class="journal-series"><summary><%= group %> · 系列阅读（<%= items.indexOf(post)+1 %>/<%= items.length %>）</summary>
-  <% for (const item of items) { %><a href="/post/<%= item.slug %>/"><%= item.title %><%= item===post ? ' · 当前' : '' %></a><% } %>
+<details class="journal-series" open>
+  <summary><%= group %> · 系列阅读（<%= items.indexOf(post) + 1 %>/<%= items.length %>）</summary>
+  <ol>
+    <% for (const item of items) { %>
+      <li><% if (item === post) { %><span aria-current="page"><%= item.title %> · 当前</span><% } else { %><a href="<%= postUrl(item.slug) %>"><%= item.title %></a><% } %></li>
+    <% } %>
+  </ol>
 </details>

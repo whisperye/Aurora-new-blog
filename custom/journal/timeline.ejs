@@ -1,10 +1,12 @@
-<section class="aurora-journal"><p class="lead">从九月进油专，到写下第一篇算法笔记。</p>
-  <div class="panel events">
-    <% for (const [when, what, slug] of milestones) { %>
-      <a href="/post/<%= slug %>/">
-        <h3><%= what %> ↗</h3>
-        <time datetime="<%= when.replaceAll('.', '-') %>"><%= when %></time>
-      </a>
+<section class="aurora-journal">
+  <p class="lead">记录搭建博客、写下第一篇文章，以及之后想留住的小事。</p>
+  <% if (!milestones.length) { %><p>时间轴暂时没有记录。</p><% } %>
+  <ol class="panel events">
+    <% for (const [when, what, slug] of milestones) { const href = postUrl(slug); %>
+      <li>
+        <time datetime="<%= when %>"><%= when %></time>
+        <h3><% if (href) { %><a href="<%= href %>"><%= what %> ↗</a><% } else { %><%= what %><% } %></h3>
+      </li>
     <% } %>
-  </div>
+  </ol>
 </section>
