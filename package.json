@@ -1,0 +1,29 @@
+{
+  "name": "hexo-aurora-starter",
+  "version": "1.0.0",
+  "private": true,
+  "description": "一个基于 Hexo + Aurora 主题的博客模板，带学习路线、互动代码卡片等定制，开箱即用。",
+  "scripts": {
+    "build": "hexo generate",
+    "server": "hexo server",
+    "clean": "hexo clean",
+    "deploy": "hexo deploy",
+    "apply-custom": "node scripts/apply-custom.js"
+  },
+  "hexo": {
+    "version": "7.3.0"
+  },
+  "dependencies": {
+    "hexo": "^7.0.0",
+    "hexo-generator-archive": "^2.0.0",
+    "hexo-generator-category": "^2.0.0",
+    "hexo-generator-index": "^3.0.0",
+    "hexo-generator-tag": "^2.0.0",
+    "hexo-plugin-aurora": "^1.8.4",
+    "hexo-renderer-ejs": "^2.0.0",
+    "hexo-renderer-marked": "^6.0.0",
+    "hexo-renderer-stylus": "^3.0.0",
+    "hexo-server": "^3.0.0",
+    "hexo-theme-aurora": "^2.5.3"
+  }
+}

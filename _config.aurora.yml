@@ -1,0 +1,169 @@
+#! ---------------------------------------------------------------
+#! Aurora Theme for Hexo
+#! ---------------------------------------------------------------
+#! 模板默认值，克隆后请把标注 [改] 的字段改成你自己的信息
+
+#! ---------------------------------------------------------------
+#! Site Configs
+#! ---------------------------------------------------------------
+site:
+  subtitle: 记录成长，记录心得    # [改] 副标题
+  author: 你的名字               # [改] 作者名
+  nick: 你的名字                 # [改] 昵称
+  description: 我的个人博客       # [改] 站点描述
+  link: '/'
+  language: zh-CN
+  multi_language: true
+  logo: '/img/avatar.png'        # [改] 头像路径（放 source/img/ 下）
+  avatar: '/img/avatar.png'
+  beian:
+    number: ''
+    link: ''
+  police_beian:
+    number: ''
+    link: ''
+  started_date:                   # [改] 博客开始日期，如 2026-01-01
+  pathSlug: 'slug'
+
+#! ---------------------------------------------------------------
+#! Authors Configs
+#! ---------------------------------------------------------------
+authors: {}
+
+#! ---------------------------------------------------------------
+#! Menu Configs
+#! ---------------------------------------------------------------
+menu:
+  About: true
+  Tags: true
+  Archives: true
+  Friends: false
+
+#! ---------------------------------------------------------------
+#! Theme Config
+#! ---------------------------------------------------------------
+theme:
+  dark_mode: true
+  profile_shape: diamond
+  feature: true
+  gradient:
+    color_1: '#24c6dc'
+    color_2: '#5433ff'
+    color_3: '#ff0099'
+
+#! ---------------------------------------------------------------
+#! Social Configs
+#! ---------------------------------------------------------------
+socials:
+  github: https://github.com/你的用户名   # [改] 你的 GitHub 地址
+  customs:
+
+#! ---------------------------------------------------------------
+#! Site Meta Configs
+#! ---------------------------------------------------------------
+site_meta:
+  cdn: cn
+  favicon: '/img/avatar.png'
+  description: 我的个人博客   # [改]
+  keywords: ''
+  author: 你的名字           # [改]
+
+#! ---------------------------------------------------------------
+#! Plugins（评论、统计等，默认全部关闭，按需开启）
+#! ---------------------------------------------------------------
+
+gitalk:
+  enable: false
+  autoExpand: true
+  clientID: ''
+  clientSecret: ''
+  repo: ''
+  owner: ''
+  admin: ['']
+  id: uid
+  language: en
+  distractionFreeMode: true
+  recentComment: true
+  proxy: ''
+
+valine:
+  enable: false
+  app_id:
+  app_key:
+  avatar: ''
+  placeholder: Leave your thoughts behind~
+  visitor: true
+  lang: en
+  avatarForce: false
+  meta: ['nick', 'mail']
+  requiredFields: ['nick', 'mail']
+  admin: ''
+  recentComment: true
+
+twikoo:
+  enable: false
+  recentComment: true
+  envId: ''
+  lang: 'en'
+
+waline:
+  enable: false
+  recentComment: true
+  reaction: false
+  login: 'disable'
+  meta: ['nick', 'mail']
+  requiredMeta: ['nick', 'mail']
+  commentSorting: 'latest'
+  wordLimit: 0
+  imageUploader: false
+  pageSize: 10
+  serverURL: ''
+
+busuanzi:
+  enable: false
+
+copy_protection:
+  enable: true
+  author:
+    cn: 作者
+    en: Author
+  link:
+    cn: 本文来自于
+    en: Article is from
+  license:
+    cn: 博客内容遵循 署名-非商业性使用-相同方式共享 4.0 国际 (CC BY-NC-SA 4.0) 协议
+    en: This content is shared under the CC BY-NC-SA 4.0 protocol (Non-Commercial)
+
+#! ---------------------------------------------------------------
+#! Aurora Bot
+#! ---------------------------------------------------------------
+aurora_bot:
+  enable: false
+  locale: en
+  bot_type: dia
+  tips:
+
+#! ---------------------------------------------------------------
+#! Injections
+#! ---------------------------------------------------------------
+injects:
+  scripts:
+  css:
+
+#! ---------------------------------------------------------------
+#! Footer links
+#! ---------------------------------------------------------------
+footer_links:
+  - title:
+    links:
+      - title:
+        url:
+      - title: Friends
+        mode: 'links'
+
+#! ---------------------------------------------------------------
+#! Highlighter Shiki
+#! ---------------------------------------------------------------
+shiki:
+  enable: true
+  backgroundColor: "#1a1a1a"
